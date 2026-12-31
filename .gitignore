@@ -13,3 +13,6 @@ test/
 *.keras
 *.pkl
 6- CNN/Cat-Vs-Dog-Image-Classification /archive.zip
+# Cat vs Dog dataset
+6- CNN/Cat-Vs-Dog-Image-Classification /data/
+6- CNN/Cat-Vs-Dog-Image-Classification /archive.zip
